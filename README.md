@@ -2,6 +2,7 @@
 
 Author: Mark Daniel G. Dacer
 Live Version: https://dacer-tongits.netlify.app/
+
 Tongits Table is a browser-based Tongits web app with 1 human player against 2 AI bots. It runs as a static front-end project using HTML, CSS, and JavaScript.
 
 ## How To Run
